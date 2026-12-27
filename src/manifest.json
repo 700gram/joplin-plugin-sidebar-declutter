@@ -1,0 +1,16 @@
+{
+	"manifest_version": 1,
+	"id": "com.example.SidebarDeclutter",
+	"app_min_version": "3.7",
+	"version": "1.0.0",
+	"name": "Sidebar Declutter",
+	"description": "SidebarDeclutter helps keep the sidebar uncluttered by hiding unwanted sections",
+	"author": "700grm",
+	"homepage_url": "https://github.com/700gram/joplin-plugin-sidebar-declutter",
+	"repository_url": "https://github.com/700gram/joplin-plugin-sidebar-declutter",
+	"keywords": [],
+	"categories": [],
+	"screenshots": [],
+	"icons": {},
+	"promo_tile": {}
+}

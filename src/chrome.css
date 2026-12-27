@@ -1,0 +1,8 @@
+button.sidebar-sync-button {
+	display: none !important;
+}
+
+.sync-report-toggle,
+#sync-report {
+	display: none !important;
+}
